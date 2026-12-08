@@ -52,7 +52,7 @@
     "postcss-selector-parser": "^7.1.6",
     "source-map-js": "^1.2.2",
     "tinypool": "^2.2.0",
-    "vite": "^6.4.4",
+    "vite": "^6.4.5",
     "ws": "^8.23.1",
   },
   "packages": {
