@@ -11,6 +11,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Repository moved to the [`matinfo-tech`](https://github.com/matinfo-tech) GitHub organization; package metadata, docs links, badges and the docs site URL (`https://matinfo-tech.github.io/vitepress-plugin-quiz/`) updated accordingly. The npm package name is unchanged.
 
+### Security
+
+- Resolved dev-dependency advisories in cross-spawn, glob and ws via overrides (`cross-spawn` ^7.1.2, `glob` ^15.0.2, `ws` ^8.23.1).
+- `audit` ignores GHSA-g3hv-75wg-m249 and GHSA-c859-jr93-m5j4 (`minimatch` 9/10, dev-only transitive via vue-tsc, typescript-eslint, vite-plugin-dts and glob; no patched 9.x/10.x release, and overriding to 11 would break eslint's minimatch 3).
+
 ## [1.1.0] - 2026-10-14
 
 ### Added

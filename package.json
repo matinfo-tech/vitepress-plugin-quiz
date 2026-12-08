@@ -35,7 +35,7 @@
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "format": "prettier --write .",
-    "audit": "bun audit --ignore GHSA-hp3w-g68c-fv3c"
+    "audit": "bun audit --ignore GHSA-hp3w-g68c-fv3c --ignore GHSA-g3hv-75wg-m249 --ignore GHSA-c859-jr93-m5j4"
   },
   "keywords": [
     "vitepress",
@@ -106,6 +106,9 @@
     "source-map-js": "^1.2.2",
     "tinypool": "^2.2.0",
     "@humanfs/node": "^0.17.0",
-    "@vue/server-renderer": "^3.5.44"
+    "@vue/server-renderer": "^3.5.44",
+    "cross-spawn": "^7.1.2",
+    "glob": "^15.0.2",
+    "ws": "^8.23.1"
   }
 }
