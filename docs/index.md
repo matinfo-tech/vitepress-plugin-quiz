@@ -17,7 +17,7 @@ hero:
       link: /examples/basic
     - theme: alt
       text: View on GitHub
-      link: https://github.com/matinfo/vitepress-plugin-quiz
+      link: https://github.com/matinfo-tech/vitepress-plugin-quiz
 
 features:
   - icon: 📝

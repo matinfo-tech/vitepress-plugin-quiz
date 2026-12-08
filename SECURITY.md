@@ -10,7 +10,7 @@
 
 Please **do not** open a public GitHub issue for security vulnerabilities.
 
-Instead, use [GitHub's private security advisory reporting](https://github.com/matinfo/vitepress-plugin-quiz/security/advisories/new) or send an email to the maintainer.
+Instead, use [GitHub's private security advisory reporting](https://github.com/matinfo-tech/vitepress-plugin-quiz/security/advisories/new) or send an email to the maintainer.
 
 You can expect an acknowledgement within 48 hours and a patch or mitigation plan within 7 days for critical issues.
 

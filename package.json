@@ -1,6 +1,6 @@
 {
   "name": "@matinfo/vitepress-plugin-quiz",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "A VitePress plugin to add interactive quizzes using :::quiz fenced blocks in Markdown",
   "publishConfig": {
     "access": "public"
@@ -82,12 +82,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/matinfo/vitepress-plugin-quiz.git"
+    "url": "git+https://github.com/matinfo-tech/vitepress-plugin-quiz.git"
   },
   "bugs": {
-    "url": "https://github.com/matinfo/vitepress-plugin-quiz/issues"
+    "url": "https://github.com/matinfo-tech/vitepress-plugin-quiz/issues"
   },
-  "homepage": "https://matinfo.github.io/vitepress-plugin-quiz/",
+  "homepage": "https://matinfo-tech.github.io/vitepress-plugin-quiz/",
   "engines": {
     "node": ">=18.0.0"
   },

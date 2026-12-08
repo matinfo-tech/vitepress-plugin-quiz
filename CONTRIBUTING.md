@@ -8,7 +8,7 @@ Thank you for considering a contribution to `vitepress-plugin-quiz`!
 
 ```sh
 # Clone the repo
-git clone https://github.com/matinfo/vitepress-plugin-quiz.git
+git clone https://github.com/matinfo-tech/vitepress-plugin-quiz.git
 cd vitepress-plugin-quiz
 
 # Install dependencies
