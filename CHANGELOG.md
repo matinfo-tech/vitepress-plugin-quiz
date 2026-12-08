@@ -5,6 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.1] - 2026-12-08
+
+### Changed
+
+- Repository moved to the [`matinfo-tech`](https://github.com/matinfo-tech) GitHub organization; package metadata, docs links, badges and the docs site URL (`https://matinfo-tech.github.io/vitepress-plugin-quiz/`) updated accordingly. The npm package name is unchanged.
+
+### Security
+
+- Resolved dev-dependency advisories in cross-spawn, glob and ws via overrides (`cross-spawn` ^7.1.2, `glob` ^15.0.2, `ws` ^8.23.1).
+- `audit` ignores GHSA-g3hv-75wg-m249 and GHSA-c859-jr93-m5j4 (`minimatch` 9/10, dev-only transitive via vue-tsc, typescript-eslint, vite-plugin-dts and glob; no patched 9.x/10.x release, and overriding to 11 would break eslint's minimatch 3).
+
 ## [1.1.0] - 2026-10-14
 
 ### Added
@@ -100,11 +111,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - VitePress docs site deployed to GitHub Pages.
 - GitHub Actions workflows for docs deployment (on push to `main`) and npm publish (on `v*` tag).
 
-[1.1.0]: https://github.com/matinfo/vitepress-plugin-quiz/compare/v1.0.6...v1.1.0
-[1.0.6]: https://github.com/matinfo/vitepress-plugin-quiz/compare/v1.0.5...v1.0.6
-[1.0.5]: https://github.com/matinfo/vitepress-plugin-quiz/compare/v1.0.4...v1.0.5
-[1.0.4]: https://github.com/matinfo/vitepress-plugin-quiz/compare/v1.0.3...v1.0.4
-[1.0.3]: https://github.com/matinfo/vitepress-plugin-quiz/compare/v1.0.2...v1.0.3
-[1.0.2]: https://github.com/matinfo/vitepress-plugin-quiz/compare/v1.0.1...v1.0.2
-[1.0.1]: https://github.com/matinfo/vitepress-plugin-quiz/compare/v1.0.0...v1.0.1
-[1.0.0]: https://github.com/matinfo/vitepress-plugin-quiz/releases/tag/v1.0.0
+[1.1.1]: https://github.com/matinfo-tech/vitepress-plugin-quiz/compare/v1.1.0...v1.1.1
+[1.1.0]: https://github.com/matinfo-tech/vitepress-plugin-quiz/compare/v1.0.6...v1.1.0
+[1.0.6]: https://github.com/matinfo-tech/vitepress-plugin-quiz/compare/v1.0.5...v1.0.6
+[1.0.5]: https://github.com/matinfo-tech/vitepress-plugin-quiz/compare/v1.0.4...v1.0.5
+[1.0.4]: https://github.com/matinfo-tech/vitepress-plugin-quiz/compare/v1.0.3...v1.0.4
+[1.0.3]: https://github.com/matinfo-tech/vitepress-plugin-quiz/compare/v1.0.2...v1.0.3
+[1.0.2]: https://github.com/matinfo-tech/vitepress-plugin-quiz/compare/v1.0.1...v1.0.2
+[1.0.1]: https://github.com/matinfo-tech/vitepress-plugin-quiz/compare/v1.0.0...v1.0.1
+[1.0.0]: https://github.com/matinfo-tech/vitepress-plugin-quiz/releases/tag/v1.0.0

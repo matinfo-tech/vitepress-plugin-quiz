@@ -26,11 +26,11 @@ export default defineConfig({
         items: [
           {
             text: "Changelog",
-            link: "https://github.com/matinfo/vitepress-plugin-quiz/blob/main/CHANGELOG.md",
+            link: "https://github.com/matinfo-tech/vitepress-plugin-quiz/blob/main/CHANGELOG.md",
           },
           {
             text: "Contributing",
-            link: "https://github.com/matinfo/vitepress-plugin-quiz/blob/main/CONTRIBUTING.md",
+            link: "https://github.com/matinfo-tech/vitepress-plugin-quiz/blob/main/CONTRIBUTING.md",
           },
         ],
       },
@@ -58,11 +58,13 @@ export default defineConfig({
     ],
 
     editLink: {
-      pattern: "https://github.com/matinfo/vitepress-plugin-quiz/edit/main/docs/:path",
+      pattern: "https://github.com/matinfo-tech/vitepress-plugin-quiz/edit/main/docs/:path",
       text: "Edit this page on GitHub",
     },
 
-    socialLinks: [{ icon: "github", link: "https://github.com/matinfo/vitepress-plugin-quiz" }],
+    socialLinks: [
+      { icon: "github", link: "https://github.com/matinfo-tech/vitepress-plugin-quiz" },
+    ],
 
     footer: {
       message: "Released under the GPL-3.0 License.",

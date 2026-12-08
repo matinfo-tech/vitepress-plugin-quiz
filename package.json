@@ -1,6 +1,6 @@
 {
   "name": "@matinfo/vitepress-plugin-quiz",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "A VitePress plugin to add interactive quizzes using :::quiz fenced blocks in Markdown",
   "publishConfig": {
     "access": "public"
@@ -35,7 +35,7 @@
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "format": "prettier --write .",
-    "audit": "bun audit --ignore GHSA-hp3w-g68c-fv3c"
+    "audit": "bun audit --ignore GHSA-hp3w-g68c-fv3c --ignore GHSA-g3hv-75wg-m249 --ignore GHSA-c859-jr93-m5j4"
   },
   "keywords": [
     "vitepress",
@@ -82,12 +82,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/matinfo/vitepress-plugin-quiz.git"
+    "url": "git+https://github.com/matinfo-tech/vitepress-plugin-quiz.git"
   },
   "bugs": {
-    "url": "https://github.com/matinfo/vitepress-plugin-quiz/issues"
+    "url": "https://github.com/matinfo-tech/vitepress-plugin-quiz/issues"
   },
-  "homepage": "https://matinfo.github.io/vitepress-plugin-quiz/",
+  "homepage": "https://matinfo-tech.github.io/vitepress-plugin-quiz/",
   "engines": {
     "node": ">=18.0.0"
   },
@@ -106,6 +106,9 @@
     "source-map-js": "^1.2.2",
     "tinypool": "^2.2.0",
     "@humanfs/node": "^0.17.0",
-    "@vue/server-renderer": "^3.5.44"
+    "@vue/server-renderer": "^3.5.44",
+    "cross-spawn": "^7.1.2",
+    "glob": "^15.0.2",
+    "ws": "^8.23.1"
   }
 }
